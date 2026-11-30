@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Twist Bakery · Homemade Cinnamon Buns &amp; Pretzel Rolls</title>
+  <meta name="description" content="Homemade cinnamon buns and pretzel rolls from Springfield, IL. Baked fresh every Monday and shipped Tuesday with USPS Priority Mail, or pick up locally.">
+  <link rel="canonical" href="https://goldentwist.example/">
+  <meta name="theme-color" content="#7a3e1d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Golden Twist Bakery">
+  <meta property="og:title" content="Golden Twist Bakery · Fresh cinnamon buns &amp; pretzel rolls">
+  <meta property="og:description" content="Baked fresh Monday, shipped Tuesday. Order this week's batch online.">
+  <meta property="og:url" content="https://goldentwist.example/">
+  <meta property="og:image" content="https://goldentwist.example/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A box of iced cinnamon buns and salted pretzel rolls">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Golden Twist Bakery",
+    "url": "https://goldentwist.example/",
+    "image": "https://goldentwist.example/img/og.png",
+    "logo": "https://goldentwist.example/img/icon-512.png",
+    "description": "Homemade cinnamon buns and pretzel rolls, baked fresh every Monday and shipped Tuesday with USPS Priority Mail.",
+    "email": "hello@goldentwist.example",
+    "address": { "@type": "PostalAddress", "addressLocality": "Springfield", "addressRegion": "IL", "addressCountry": "US" },
+    "areaServed": "US",
+    "hasMenu": "https://goldentwist.example/#menu",
+    "servesCuisine": "Baked goods"
+  }
+  </script>
+  <script type="module" src="/js/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to the menu</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="38" height="38"><span>Golden Twist Bakery</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" aria-current="page">Shop</a>
+        <a href="/about"><span class="nav-about-full">About &amp; FAQ</span><span class="nav-about-short">About</span></a>
+        <a class="cart-link" href="/cart"><span aria-hidden="true">Cart</span><span class="visually-hidden" data-cart-label>Cart</span> <span class="cart-count" data-cart-count data-empty="true" aria-hidden="true">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Meet Sam: the home page hero (all text and the photo are edited in /admin → Settings) -->
+    <section class="meet-hero" id="meet" aria-labelledby="meet-title">
+      <div class="wrap">
+        <article class="meet-card">
+          <div class="meet-photo"><img id="meet-photo" src="/img/baker-placeholder.svg" alt="Sam, the baker" width="800" height="1000" fetchpriority="high"></div>
+          <div class="meet-body">
+            <p class="meet-eyebrow">Meet your baker</p>
+            <h1 id="meet-title">Hi, I'm Sam!</h1>
+            <p class="meet-tagline" id="meet-tagline">Baker · Springfield, IL</p>
+            <p class="meet-bio" id="meet-bio">Homemade cinnamon buns and pretzel rolls, baked fresh every Monday.</p>
+            <dl class="meet-facts" id="meet-facts"></dl>
+            <a class="btn meet-cta" href="#menu">See this week's bakes <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="hero" aria-label="This week's schedule">
+      <div class="wrap">
+        <h2 class="hero-title" id="hero-title">Fresh from our oven to your door</h2>
+        <ol class="schedule" aria-label="How the week works">
+          <li><span class="step-label">Order by</span><span class="step-value" id="step-cutoff">Sat 11:59 PM</span></li>
+          <li><span class="step-label">Baked</span><span class="step-value" id="step-bake">Monday</span></li>
+          <li><span class="step-label">Shipped</span><span class="step-value" id="step-ship">Tuesday</span></li>
+        </ol>
+        <p class="banner-text" id="banner-text">Baked fresh Monday · Shipped Tuesday</p>
+        <div class="status" id="status" role="status" hidden>
+          <span class="status-dot" aria-hidden="true"></span>
+          <div><strong></strong><p></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="menu" aria-labelledby="menu-title" tabindex="-1">
+      <div class="wrap">
+        <h2 id="menu-title">This week's menu</h2>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <p class="loading">Loading this week's menu…</p>
+        </div>
+      </div>
+    </section>
+    <section class="kind-words" id="kind-words" aria-labelledby="kind-title">
+      <div class="wrap">
+        <h2 id="kind-title">Kind words</h2>
+        <div id="kind-root"><p class="loading">Loading…</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p><strong data-store-name>Golden Twist Bakery</strong> · Springfield, Illinois</p>
+        <p>Questions? Email <a data-contact-email href="mailto:hello@goldentwist.example">hello@goldentwist.example</a><span data-contact-phone hidden> · <a href="#"></a></span></p>
+        <p class="fine">Secure checkout by Stripe. We never see or store your card number.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/reviews">Reviews</a></li>
+        <li><a href="/about#faq">FAQ</a></li>
+        <li><a href="/about#shipping">Shipping Policy</a></li>
+        <li><a href="/about#refunds">Refund Policy</a></li>
+        <li><a href="/about#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

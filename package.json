@@ -1,0 +1,33 @@
+{
+  "name": "goldentwist-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Golden Twist Bakery online store (Cloudflare Workers + D1 + R2 + Stripe Checkout)",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply goldentwist-db --local && wrangler dev --infer-origin-from-routes=false",
+    "deploy": "wrangler d1 migrations apply goldentwist-db --remote && wrangler deploy",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "stripe:listen": "node scripts/stripe-listen.mjs",
+    "hash-password": "node scripts/hash-password.mjs",
+    "reset-password": "node scripts/reset-password.mjs",
+    "vapid-keys": "node scripts/vapid-keys.mjs"
+  },
+  "dependencies": {
+    "hono": "^4.13.23",
+    "stripe": "^23.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.1",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.169.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

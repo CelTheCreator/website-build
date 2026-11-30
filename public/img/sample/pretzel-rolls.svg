@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Salted pretzel rolls in a basket">
+  <defs>
+    <radialGradient id="crust" cx="40%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#a65a26"/><stop offset=".6" stop-color="#7a3a12"/><stop offset="1" stop-color="#4f230a"/>
+    </radialGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe2cf"/><stop offset="1" stop-color="#dcc3a1"/>
+    </linearGradient>
+    <symbol id="roll" viewBox="-110 -90 220 180">
+      <ellipse cx="0" cy="10" rx="102" ry="72" fill="#3a1a06" opacity=".25"/>
+      <ellipse cx="0" cy="0" rx="100" ry="72" fill="url(#crust)"/>
+      <path d="M-50 -38 C-15 -10 15 10 50 38 M50 -38 C15 -10 -15 10 -50 38" stroke="#e0ad72" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <ellipse cx="-40" cy="-40" rx="28" ry="12" fill="#c77a3e" opacity=".45" transform="rotate(-20 -40 -40)"/>
+      <g fill="#fffaf2">
+        <rect x="-70" y="-10" width="9" height="7" rx="2" transform="rotate(20 -66 -7)"/>
+        <rect x="-30" y="-50" width="8" height="6" rx="2"/>
+        <rect x="20" y="-45" width="9" height="7" rx="2" transform="rotate(-15 24 -42)"/>
+        <rect x="60" y="-5" width="8" height="6" rx="2"/>
+        <rect x="30" y="30" width="9" height="6" rx="2" transform="rotate(30 34 33)"/>
+        <rect x="-40" y="35" width="8" height="7" rx="2"/>
+        <rect x="-5" y="45" width="7" height="6" rx="2"/>
+        <rect x="75" y="25" width="7" height="6" rx="2"/>
+        <rect x="-85" y="20" width="7" height="6" rx="2"/>
+      </g>
+    </symbol>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="440" rx="330" ry="110" fill="#b98a55"/>
+  <ellipse cx="400" cy="420" rx="310" ry="95" fill="#f5ecdc"/>
+  <use href="#roll" x="105" y="160" width="250" height="205"/>
+  <use href="#roll" x="275" y="130" width="250" height="205"/>
+  <use href="#roll" x="445" y="160" width="250" height="205"/>
+  <use href="#roll" x="185" y="270" width="250" height="205"/>
+  <use href="#roll" x="365" y="270" width="250" height="205"/>
+  <path d="M70 440 C120 545 680 545 730 440 L730 470 C680 585 120 585 70 470 Z" fill="#9c6b3a"/>
+</svg>

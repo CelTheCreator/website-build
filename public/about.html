@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About, FAQ &amp; Policies · Golden Twist Bakery</title>
+  <meta name="description" content="About Golden Twist Bakery, frequently asked questions, shipping policy, refund policy and contact information.">
+  <link rel="canonical" href="https://goldentwist.example/about">
+  <meta name="theme-color" content="#7a3e1d">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Golden Twist Bakery">
+  <meta property="og:title" content="About Golden Twist Bakery">
+  <meta property="og:description" content="A small home bakery in Springfield, IL. Baked fresh Monday, shipped Tuesday.">
+  <meta property="og:url" content="https://goldentwist.example/about">
+  <meta property="og:image" content="https://goldentwist.example/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/about.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="38" height="38"><span>Golden Twist Bakery</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/">Shop</a>
+        <a href="/about" aria-current="page"><span class="nav-about-full">About &amp; FAQ</span><span class="nav-about-short">About</span></a>
+        <a class="cart-link" href="/cart"><span aria-hidden="true">Cart</span><span class="visually-hidden" data-cart-label>Cart</span> <span class="cart-count" data-cart-count data-empty="true" aria-hidden="true">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <h1>About us</h1>
+      <ul class="page-toc" aria-label="On this page">
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#shipping">Shipping</a></li>
+        <li><a href="#refunds">Refunds</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <section class="section-card prose" id="about" aria-label="About us"><p class="loading">Loading…</p></section>
+      <section class="section-card prose" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><div data-content="faq"></div></section>
+      <section class="section-card prose" id="shipping" aria-labelledby="ship-h"><h2 id="ship-h">Shipping policy</h2><div data-content="shippingPolicy"></div></section>
+      <section class="section-card prose" id="refunds" aria-labelledby="refund-h"><h2 id="refund-h">Refund policy</h2><div data-content="refundPolicy"></div></section>
+      <section class="section-card prose" id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact us</h2>
+        <p>Email: <a data-contact-email href="mailto:hello@goldentwist.example">hello@goldentwist.example</a></p>
+        <p data-contact-phone hidden>Phone: <a href="#"></a></p>
+        <p>We usually reply within a day.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p><strong data-store-name>Golden Twist Bakery</strong> · Springfield, Illinois</p>
+        <p>Questions? Email <a data-contact-email href="mailto:hello@goldentwist.example">hello@goldentwist.example</a></p>
+        <p class="fine">Secure checkout by Stripe. We never see or store your card number.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/reviews">Reviews</a></li>
+        <li><a href="/about#faq">FAQ</a></li>
+        <li><a href="/about#shipping">Shipping Policy</a></li>
+        <li><a href="/about#refunds">Refund Policy</a></li>
+        <li><a href="/about#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /api/
+Disallow: /thanks
+Disallow: /review$
+
+Sitemap: https://goldentwist.example/sitemap.xml

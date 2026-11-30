@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bakery Admin · Golden Twist Bakery</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#7a3e1d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/admin/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Bakery">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script type="module" src="/admin/admin.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <img src="/favicon.svg" alt="" width="34" height="34">
+    <span class="title">Bakery Admin</span>
+    <span class="test-badge" id="test-badge" hidden>TEST MODE</span>
+    <a class="view-shop" href="/" target="_blank" rel="noopener">View shop ↗</a>
+  </header>
+
+  <!-- Login -->
+  <main id="login-view" class="view" hidden>
+    <form id="login-form" class="card login-card" novalidate>
+      <h1>Welcome back!</h1>
+      <!-- Not secret: lets phone password managers save and fill the login. -->
+      <label for="username">Account</label>
+      <input id="username" name="username" type="text" autocomplete="username" value="Golden Twist Bakery owner" readonly>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <p class="form-error" id="login-error" role="alert"></p>
+      <button class="big-btn" type="submit">Log in</button>
+    </form>
+  </main>
+
+  <!-- App -->
+  <div id="app-view" hidden>
+    <h1 class="visually-hidden">Bakery Admin</h1>
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" class="tab" data-tab="week" aria-current="page">This Week</button>
+      <button type="button" class="tab" data-tab="orders">Orders</button>
+      <button type="button" class="tab" data-tab="products">Products</button>
+      <button type="button" class="tab" data-tab="reviews">Reviews</button>
+      <button type="button" class="tab" data-tab="settings">Settings</button>
+    </nav>
+    <main class="view">
+      <section id="tab-week" class="tab-panel" aria-label="This week"></section>
+      <section id="tab-products" class="tab-panel" aria-label="Products" hidden></section>
+      <section id="tab-orders" class="tab-panel" aria-label="Orders" hidden></section>
+      <section id="tab-reviews" class="tab-panel" aria-label="Reviews" hidden></section>
+      <section id="tab-settings" class="tab-panel" aria-label="Settings" hidden></section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="confirm-dialog" class="dialog">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <div id="confirm-body"></div>
+      <div class="dialog-actions">
+        <button class="big-btn secondary" value="cancel" type="submit">Cancel</button>
+        <button class="big-btn" id="confirm-ok" value="ok" type="submit">OK</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="edit-dialog" class="dialog">
+    <form id="edit-form" novalidate></form>
+  </dialog>
+
+  <dialog id="product-dialog" class="dialog dialog-full">
+    <form id="product-form" novalidate></form>
+  </dialog>
+</body>
+</html>

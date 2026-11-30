@@ -1,0 +1,63 @@
+// Cloudflare configuration for the Golden Twist Bakery site.
+// No secrets live here. Secrets are set with `npx wrangler secret put NAME` (see SETUP.md).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "goldentwist-site",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // The owner's Cloudflare Account ID (Cloudflare dashboard → Account home → "Account ID").
+  // Not a secret. Uncomment and paste it so wrangler always uses the right account (SETUP.md step 2).
+  // "account_id": "PASTE_ACCOUNT_ID_HERE",
+
+  // The live addresses. Cloudflare creates the DNS records and HTTPS certificates
+  // for these automatically on deploy (the domain is already on this account).
+  "routes": [
+    { "pattern": "goldentwist.example", "custom_domain": true },
+    { "pattern": "www.goldentwist.example", "custom_domain": true }
+  ],
+  // No extra *.workers.dev address: the shop, admin and checkout only live on the real domain.
+  "workers_dev": false,
+  "preview_urls": false,
+
+  // Static files (HTML, CSS, JS, images) in /public are served for free.
+  // Paths listed in run_worker_first go to our code instead.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/admin", "/admin/*", "/photos/*"]
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "goldentwist-db",
+      // Replace with the id printed by `npx wrangler d1 create goldentwist-db` (SETUP.md step 3).
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      // Local development (`npm run dev`) uses its own separate database under this id,
+      // so it never touches the live one.
+      "preview_database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  "r2_buckets": [
+    { "binding": "IMAGES", "bucket_name": "goldentwist-images" },
+    { "binding": "BACKUPS", "bucket_name": "goldentwist-backups" }
+  ],
+
+  // Every 15 minutes: automatic weekly reset (if turned on), weekly backup,
+  // and cleanup of abandoned checkouts.
+  "triggers": { "crons": ["*/15 * * * *"] },
+
+  "vars": {
+    // Shown as the "from" address on optional shipped emails (Resend).
+    "EMAIL_FROM": "Golden Twist Bakery <hello@goldentwist.example>",
+    // Contact for push services (Web Push / VAPID). Keys are secrets: npm run vapid-keys.
+    "VAPID_SUBJECT": "mailto:hello@goldentwist.example"
+  },
+
+  "observability": { "enabled": true }
+}

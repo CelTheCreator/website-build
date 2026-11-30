@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Photo of Sam coming soon">
+  <defs>
+    <linearGradient id="bgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7d2"/><stop offset="1" stop-color="#e6cba6"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bgr)"/>
+  <g fill="#c79a6b">
+    <!-- chef hat -->
+    <path d="M285 285 C230 280 215 200 270 175 C285 120 365 105 400 150 C435 105 515 120 530 175 C585 200 570 280 515 285 Z" fill="#fffaf2" stroke="#d9bf9c" stroke-width="6"/>
+    <rect x="285" y="270" width="230" height="60" rx="10" fill="#fffaf2" stroke="#d9bf9c" stroke-width="6"/>
+    <!-- head + shoulders -->
+    <rect x="355" y="480" width="90" height="140" rx="30"/>
+    <circle cx="400" cy="420" r="105"/>
+    <path d="M160 1000 C160 760 260 600 400 600 C540 600 640 760 640 1000 Z"/>
+    <!-- apron -->
+    <path d="M330 640 L470 640 L500 1000 L300 1000 Z" fill="#fffaf2" opacity=".85"/>
+  </g>
+  <rect x="140" y="660" width="520" height="110" rx="55" fill="#7a3e1d" opacity=".92"/>
+  <text x="400" y="728" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#fff">Photo coming soon</text>
+</svg>

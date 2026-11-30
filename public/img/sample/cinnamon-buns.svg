@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Four iced cinnamon buns in a box">
+  <defs>
+    <radialGradient id="dough" cx="45%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#f0b773"/><stop offset=".7" stop-color="#d98d47"/><stop offset="1" stop-color="#b86a2c"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e7d2"/><stop offset="1" stop-color="#ead2b2"/>
+    </linearGradient>
+    <symbol id="bun" viewBox="-100 -100 200 200">
+      <circle cx="3" cy="4" r="90" fill="#8a4a1f" opacity=".25"/>
+      <circle cx="3" cy="0" r="88" fill="url(#dough)" stroke="#a85d2a" stroke-width="3"/>
+      <path d="M0 0 A6 6 0 0 1 12 0 A12 12 0 0 1 -12 0 A18 18 0 0 1 24 0 A24 24 0 0 1 -24 0 A30 30 0 0 1 36 0 A36 36 0 0 1 -36 0 A42 42 0 0 1 48 0 A48 48 0 0 1 -48 0 A54 54 0 0 1 60 0 A60 60 0 0 1 -60 0 A66 66 0 0 1 72 0 A72 72 0 0 1 -72 0"
+        fill="none" stroke="#7d3a12" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+      <path d="M-70 -30 C-40 -60 -20 10 10 -30 S50 -50 70 -20 M-75 20 C-45 -5 -20 55 15 15 S55 5 72 30 M-50 60 C-25 40 0 75 30 50"
+        fill="none" stroke="#fffaf0" stroke-width="11" stroke-linecap="round" opacity=".92"/>
+    </symbol>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="150" y="70" width="500" height="460" rx="18" fill="#fffdf8" stroke="#dcc4a3" stroke-width="4"/>
+  <rect x="170" y="90" width="460" height="420" rx="10" fill="#f9eedd"/>
+  <use href="#bun" x="180" y="100" width="210" height="210"/>
+  <use href="#bun" x="410" y="100" width="210" height="210"/>
+  <use href="#bun" x="180" y="295" width="210" height="210"/>
+  <use href="#bun" x="410" y="295" width="210" height="210"/>
+</svg>
