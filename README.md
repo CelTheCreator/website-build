@@ -4,6 +4,9 @@ A complete, production-ready web shop and owner app for a one-person home bakery
 week (Monday) and ships once a week (Tuesday). Built to run for **$0/month** on Cloudflare's free
 tier, with payments on Stripe Checkout, and designed so a non-technical owner can run it from a phone.
 
+**▶ Live demo: https://celthecreator.github.io/website-build/**: click around the shop, check out
+(no payment is taken), then open the owner app to see the order. Any password works there.
+
 > **Note:** this is a portfolio copy of a real project. The bakery, people, places and domain
 > (`goldentwist.example`, a reserved example domain) are fictional, and the account IDs are placeholders.
 
@@ -34,6 +37,15 @@ tier, with payments on Stripe Checkout, and designed so a non-technical owner ca
 - **Owner app as a PWA:** installable, phone-first, plain-English UI, hashed password with rate
   limiting, `__Host-` cookies and same-origin checks.
 - **150 automated tests** running inside the real Workers runtime (Vitest + `@cloudflare/vitest-plugin`).
+
+## About the live demo
+
+The demo runs entirely in your browser on GitHub Pages: the real pages from `public/` plus
+[`demo/mock-api.js`](demo/mock-api.js), which answers the same API requests the Cloudflare Worker
+does, using sample data saved in your browser (**Reset demo** clears it). ZIP-based shipping uses the
+same Census data and tiers. Checkout skips Stripe, and the atomic stock reservation, webhooks and
+login security only run in the real Worker (`src/`, covered by the test suite). Built by
+`scripts/build-demo.mjs` and published by `.github/workflows/pages.yml`.
 
 ## Docs
 

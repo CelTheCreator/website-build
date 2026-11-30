@@ -1,0 +1,16 @@
+/* Banner shown on every page of the GitHub Pages demo. */
+.demo-bar {
+  display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; justify-content: space-between;
+  padding: .55rem 1rem; background: #2f2118; color: #f6e7d2; font: 14px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  position: relative; z-index: 50;
+}
+.demo-bar strong { color: #ffd8a8; }
+.demo-links { display: flex; gap: .4rem; flex-wrap: wrap; }
+.demo-links a, .demo-links button {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 .9rem; border-radius: 999px;
+  border: 1px solid #6b5444; background: transparent; color: #fff; font: 600 13px system-ui, sans-serif; text-decoration: none; cursor: pointer;
+}
+.demo-links a:first-child { background: #a94b22; border-color: #a94b22; }
+.demo-links a:hover, .demo-links button:hover { border-color: #ffd8a8; }
+.demo-links a:focus-visible, .demo-links button:focus-visible { outline: 3px solid #ffd8a8; outline-offset: 2px; }
+/* The sticky headers sit below the banner while it's on screen. */
